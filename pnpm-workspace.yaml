@@ -1,3 +1,15 @@
-ignoredBuiltDependencies:
-  - sharp
-  - unrs-resolver
+allowBuilds:
+  sharp: false
+  unrs-resolver: false
+overrides:
+  "@ai-sdk/provider-utils": "^4.0.33"
+  baseline-browser-mapping: "^2.11.0"
+  "brace-expansion@1": "^1.1.21"
+  "brace-expansion@5": "^5.0.7"
+  browserslist: "^4.28.7"
+  js-yaml: "^4.3.2"
+  nanoid: "^3.3.18"
+  postcss: "^8.5.23"
+  sharp: "^0.35.4"
+  source-map-js: "^1.2.2"
+  zod: "^4.6.7"
